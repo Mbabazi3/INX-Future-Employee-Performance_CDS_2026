@@ -1,0 +1,29 @@
+Variable,Data Type,Analytical Role,Allowed Values / Observed Range,Sensitivity,Source Definition
+EmpNumber,str,Identifier,E1001000 to E100998,Direct employee identifier,Not defined in source workbook
+Age,int64,Numerical predictor,18 to 60,Sensitive demographic attribute,Not defined in source workbook
+Gender,str,Nominal predictor,Female; Male,Sensitive demographic attribute,Not defined in source workbook
+EducationBackground,str,Nominal predictor,Human Resources; Life Sciences; Marketing; Medical; Other; Technical Degree,Not specifically flagged,Not defined in source workbook
+MaritalStatus,str,Nominal predictor,Divorced; Married; Single,Sensitive personal attribute,Not defined in source workbook
+EmpDepartment,str,Nominal predictor,Data Science; Development; Finance; Human Resources; Research & Development; Sales,Not specifically flagged,Not defined in source workbook
+EmpJobRole,str,Nominal predictor,Business Analyst to Technical Lead,Not specifically flagged,Not defined in source workbook
+BusinessTravelFrequency,str,Nominal predictor,Non-Travel; Travel_Frequently; Travel_Rarely,Not specifically flagged,Not defined in source workbook
+DistanceFromHome,int64,Numerical predictor,1 to 29,Not specifically flagged,Not defined in source workbook
+EmpEducationLevel,int64,Ordinal predictor,1: Below College; 2: College; 3: Bachelor; 4: Master; 5: Doctor,Not specifically flagged,Available in workbook
+EmpEnvironmentSatisfaction,int64,Ordinal predictor,1: Low; 2: Medium; 3: High; 4: Very High,Not specifically flagged,Available in workbook
+EmpHourlyRate,int64,Numerical predictor,30 to 100,Not specifically flagged,Not defined in source workbook
+EmpJobInvolvement,int64,Ordinal predictor,1: Low; 2: Medium; 3: High; 4: Very High,Not specifically flagged,Available in workbook
+EmpJobLevel,int64,Ordinal predictor,1; 2; 3; 4; 5,Not specifically flagged,Not defined in source workbook
+EmpJobSatisfaction,int64,Ordinal predictor,1: Low; 2: Medium; 3: High; 4: Very High,Not specifically flagged,Available in workbook
+NumCompaniesWorked,int64,Numerical predictor,0; 1; 2; 3; 4; 5; 6; 7; 8; 9,Not specifically flagged,Not defined in source workbook
+OverTime,str,Nominal predictor,No; Yes,Not specifically flagged,Not defined in source workbook
+EmpLastSalaryHikePercent,int64,Numerical predictor,11; 12; 13; 14; 15; 16; 17; 18; 19; 20; 21; 22; 23; 24; 25,Not specifically flagged,Not defined in source workbook
+EmpRelationshipSatisfaction,int64,Ordinal predictor,1: Low; 2: Medium; 3: High; 4: Very High,Not specifically flagged,Available in workbook
+TotalWorkExperienceInYears,int64,Numerical predictor,0 to 40,Not specifically flagged,Not defined in source workbook
+TrainingTimesLastYear,int64,Numerical predictor,0; 1; 2; 3; 4; 5; 6,Not specifically flagged,Not defined in source workbook
+EmpWorkLifeBalance,int64,Ordinal predictor,1: Bad; 2: Good; 3: Better; 4: Best,Not specifically flagged,Available in workbook
+ExperienceYearsAtThisCompany,int64,Numerical predictor,0 to 40,Not specifically flagged,Not defined in source workbook
+ExperienceYearsInCurrentRole,int64,Numerical predictor,0 to 18,Not specifically flagged,Not defined in source workbook
+YearsSinceLastPromotion,int64,Numerical predictor,0 to 15,Not specifically flagged,Not defined in source workbook
+YearsWithCurrManager,int64,Numerical predictor,0 to 17,Not specifically flagged,Not defined in source workbook
+Attrition,str,"Post-employment outcome, not a predictor",No; Yes,Not specifically flagged,Not defined in source workbook
+PerformanceRating,int64,Target,1: Low; 2: Good; 3: Excellent; 4: Outstanding,Not specifically flagged,Available in workbook

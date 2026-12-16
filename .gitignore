@@ -20,6 +20,3 @@ __pycache__/
 # System files
 .DS_Store
 Thumbs.db
-
-# Raw examination dataset
-data/raw/
